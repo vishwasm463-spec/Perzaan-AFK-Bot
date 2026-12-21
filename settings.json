@@ -6,15 +6,15 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "FireDonutSMP.aternos.me",
+    "port": 19132,
     "version": "1.21.1"
   },
   "position": {
     "enabled": true,
-    "x": 0,
-    "y": 100,
-    "z": 0
+    "x": -46,
+    "y": 68,
+    "z": 37
   },
   "utils": {
     "auto-auth": {
